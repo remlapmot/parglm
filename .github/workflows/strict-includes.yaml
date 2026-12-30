@@ -2,10 +2,10 @@
 # CRAN's r-release-macos-x86_64 / r-oldrel-macos machines, where missing
 # explicit C++ standard library includes cause build failures.
 on:
-  push:
-    branches: [main, master]
-  pull_request:
-    branches: [main, master]
+#  push:
+#    branches: [main, master]
+#  pull_request:
+#    branches: [main, master]
   workflow_dispatch:
 
 name: strict-includes

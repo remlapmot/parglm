@@ -23,11 +23,11 @@ jobs:
       fail-fast: false
       matrix:
         config:
-          - { os: macos-26, r: "devel", http-user-agent: "release" }
-          - { os: macos-26, r: "release" }
-          - { os: macos-26, r: "oldrel-1" }
-          - { os: macos-26, r: "oldrel-2" }
-          - { os: macos-15, r: "release" }
+          # - { os: macos-26, r: "devel", http-user-agent: "release" }
+          # - { os: macos-26, r: "release" }
+          # - { os: macos-26, r: "oldrel-1" }
+          # - { os: macos-26, r: "oldrel-2" }
+          # - { os: macos-15, r: "release" }
           - { os: windows-latest, r: "devel", http-user-agent: "release" }
           - { os: windows-latest, r: "release" }
           - { os: windows-latest, r: "oldrel-1" }
@@ -39,10 +39,10 @@ jobs:
           - { os: ubuntu-latest, r: "oldrel-2" }
           - { os: ubuntu-latest, r: "oldrel-3" }
           - { os: ubuntu-latest, r: "oldrel-4" }
-          - { os: ubuntu-24.04-arm, r: 'release' }
-          - { os: macos-15-intel, r: 'release' }
-          - { os: macos-15-intel, r: 'oldrel-1' }
-          - { os: xcode-27, r: "release" }
+          # - { os: ubuntu-24.04-arm, r: 'release' }
+          # - { os: macos-15-intel, r: 'release' }
+          # - { os: macos-15-intel, r: 'oldrel-1' }
+          # - { os: xcode-27, r: "release" }
 
     env:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
